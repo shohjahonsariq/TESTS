@@ -1,0 +1,41 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test Exam App</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <script src="{% static 'js/theme.js' %}"></script>
+
+</head>
+<body>
+
+    <div class="bottom-nav">
+    <a href="/" class="nav-item">🏠</a>
+    <a href="javascript:history.back()" class="nav-item">⬅</a>
+    <a href="#" onclick="toggleDarkMode()" class="nav-item">🌙</a>
+    </div>
+
+
+<div class="app-container">
+    <div class="app-header">
+        <h5>📘 Test Exam</h5>
+    </div>
+
+    <div class="app-content">
+        {% block content %}{% endblock %}
+    </div>
+</div>
+
+<script src="{% static 'js/theme.js' %}"></script>
+
+
+</body>
+</html>

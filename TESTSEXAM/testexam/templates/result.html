@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+{% block content %}
+<h4>Natija</h4>
+<p>To‘g‘ri: {{ correct }}</p>
+<p>Noto‘g‘ri: {{ wrong }}</p>
+<p>Foiz: {{ percent }}%</p>
+
+<hr>
+{% for d in details %}
+<div class="mb-3">
+<b>{{ d.question }}</b><br>
+Siz: {{ d.selected }}
+{% if d.is_correct %}
+<span class="text-success">✅</span>
+{% else %}
+<span class="text-danger">❌</span><br>
+To‘g‘ri javob: <span class="text-success">{{ d.correct }}</span>
+{% endif %}
+</div>
+{% endfor %}
+
+<a href="/" class="btn btn-primary btn-block">Qayta urinib ko‘rish</a>
+{% endblock %}

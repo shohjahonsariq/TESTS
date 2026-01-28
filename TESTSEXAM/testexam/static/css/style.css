@@ -1,0 +1,131 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #4e73df, #1cc88a);
+}
+
+/* 🌙 DARK MODE BODY */
+body.dark-mode {
+    background: #121212 !important;
+}
+
+
+.app-container {
+    max-width: 480px;
+    margin: auto;
+    min-height: 100vh;
+    background: #ffffff;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+.app-header {
+    background: #4e73df;
+    color: white;
+    padding: 14px;
+    text-align: center;
+    font-weight: 600;
+}
+
+.app-content {
+    padding: 15px;
+}
+
+.card {
+    border: none;
+    border-radius: 14px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.btn {
+    border-radius: 12px;
+    padding: 12px;
+    font-weight: 500;
+}
+
+.btn-primary {
+    background: #4e73df;
+    border: none;
+}
+
+.btn-success {
+    background: #1cc88a;
+    border: none;
+}
+
+.question-img {
+    width: 100%;
+    max-height: 220px;
+    object-fit: contain;
+    border-radius: 12px;
+    background: #f1f1f1;
+    padding: 5px;
+}
+
+.choice-img {
+    width: 100%;
+    max-height: 120px;
+    object-fit: contain;
+    border-radius: 10px;
+    background: #f8f9fc;
+    padding: 5px;
+}
+
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    max-width: 480px;
+    background: #ffffff;
+    display: flex;
+    justify-content: space-around;
+    padding: 10px 0;
+    box-shadow: 0 -3px 10px rgba(0,0,0,0.1);
+}
+
+.nav-item {
+    font-size: 22px;
+    text-decoration: none;
+}
+
+.app-content {
+    padding-bottom: 70px;
+}
+
+/* DARK MODE */
+.dark-mode {
+    background: #121212 !important;
+    color: #ffffff !important;
+}
+
+.dark-mode .card {
+    background: #1e1e1e;
+    color: #ffffff;
+}
+
+.dark-mode .bottom-nav {
+    background: #1e1e1e;
+}
+.dark-mode .app-container {
+    background: #181818;
+}
+
+.dark-mode .app-header {
+    background: #1f1f1f;
+}
+
+.dark-mode .card {
+    background: #222;
+    color: #fff;
+}
+
+.dark-mode .btn-primary {
+    background: #3a3a3a;
+}
+
+.dark-mode .btn-success {
+    background: #2a7f62;
+}
+
+.dark-mode .bottom-nav {
+    background: #1f1f1f;
+}

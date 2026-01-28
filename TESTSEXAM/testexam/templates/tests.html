@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+{% block content %}
+<h5 class="mb-3">Testlar</h5>
+
+{% for t in tests %}
+<div class="card mb-3">
+  <div class="card-body">
+    <a href="{% url 'start_test' t.id %}" class="btn btn-success btn-block">{{ t.title }}</a>
+  </div>
+</div>
+{% endfor %}
+{% endblock %}
